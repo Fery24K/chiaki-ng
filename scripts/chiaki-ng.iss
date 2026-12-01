@@ -5,7 +5,7 @@
 #define MyAppPublisher "GTA 6"
 #define MyAppURL ""
 #define MyAppExeName "GTA 6.exe"
-#define MyAppPath "..\GTA6-Win"
+#define MyAppPath "..\chiaki-ng-Win"
 #define MyAppVersion() \
   GetVersionComponents(MyAppPath + "\" + MyAppExeName, Local[0], Local[1], Local[2], Local[3]), \
   Str(Local[0]) + "." + Str(Local[1]) + "." + Str(Local[2])
